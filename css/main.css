@@ -677,6 +677,19 @@ html[data-theme="dark"] .card-media--logo {
   box-sizing: border-box;
 }
 
+.card-media--logo img.logo-icon-sm {
+  width: auto;
+  height: auto;
+  max-width: 46%;
+  max-height: 78%;
+  margin: 0 auto;
+  display: block;
+  object-fit: contain;
+  object-position: center;
+  justify-self: center;
+  align-self: center;
+}
+
 .card-logo-wordmark {
   display: inline-flex;
   align-items: center;
