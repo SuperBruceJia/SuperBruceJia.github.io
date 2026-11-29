@@ -516,6 +516,21 @@ html[data-theme="dark"] .hero {
   text-decoration: underline;
 }
 
+.card-item .card-title a,
+.card-item .card-meta a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+.card-item .card-meta a:hover,
+.card-item .card-meta a:focus-visible {
+  text-decoration: underline;
+}
+
+.card-item:hover .card-title a {
+  text-decoration: underline;
+}
+
 .card-media {
   aspect-ratio: 4 / 3;
   overflow: hidden;
@@ -600,6 +615,23 @@ html[data-theme="dark"] .hero {
   color: var(--muted);
   font-size: 0.88rem;
   line-height: 1.45;
+}
+
+.card-highlight {
+  margin: 0;
+  color: var(--text);
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.card-highlight-label {
+  display: inline-block;
+  margin-right: 0.35em;
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
 .rail--products {
