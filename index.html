@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,18 +10,14 @@
   <meta name="google-site-verification" content="UZ7grdeibwJYn35EsW-Yp0Ky7_vuMG45bHI1kki15H0"/>
   <meta name="baidu-site-verification" content="WJpwHTPWUq"/>
   <link rel="shortcut icon" href="bu.ico">
-  <link rel="stylesheet" href="css/main.css?v=119">
+  <link rel="stylesheet" href="css/main.css?v=123">
   <script>
     (() => {
       try {
-        const theme = localStorage.getItem("theme");
-        document.documentElement.setAttribute(
-          "data-theme",
-          theme === "dark" ? "dark" : "light"
-        );
-      } catch (_) {
-        document.documentElement.setAttribute("data-theme", "light");
-      }
+        if (localStorage.getItem("theme") === "light") {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      } catch (_) {}
     })();
   </script>
 </head>
@@ -31,7 +27,7 @@
   <header class="site-header">
     <a class="site-brand" href="#">Shuyue Jia</a>
     <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-label="Switch to dark background">
+      <button class="theme-toggle" type="button" aria-label="Switch to light background">
         <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
           <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
           <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2.8v2.2M12 19v2.2M2.8 12h2.2M19 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M5.4 18.6l1.6-1.6M17 7l1.6-1.6"/>
@@ -89,13 +85,15 @@
             <a class="link-inline" href="#beyond">beyond the lab</a>
             <a class="marker" data-target="5" href="#beyond" aria-label="Beyond the lab">5</a>
             through teaching, service, athletics, and
-            <a class="link-inline" href="./photography.html">photography</a>
-            <a class="marker" data-target="6" href="./photography.html" aria-label="Photography">6</a>.
+            <span class="mark">
+              <a class="link-inline" href="./photography.html">photography</a>
+              <a class="marker" data-target="6" href="./photography.html" aria-label="Photography">6</a>.
+            </span>
           </p>
         </div>
         <div class="hero-visual">
           <figure>
-            <img src="./imgs/Profile/HBS.jpg" alt="Portrait of Shuyue Jia">
+            <img src="./imgs/Profile/Shuyue_Jia_Profile_BW.png" width="3062" height="3062" alt="Black-and-white portrait of Shuyue Jia">
           </figure>
         </div>
       </div>
@@ -379,7 +377,7 @@
       <div class="pillar-banner">
         <div>
           <h2>(3) Systems</h2>
-          <p>Innovation means a million people can use what you build. These products move models into real workflows.</p>
+          <p>Innovation means a million people are using what you build. These products move models into real workflows.</p>
         </div>
         <a class="know-more" href="#opensource">Open source →</a>
       </div>
@@ -1119,7 +1117,7 @@
         <div class="footnote-brand">
           <strong>Shuyue Jia</strong>
           <ul class="footnote-list">
-            <li>Innovation means a million people can use what you build.</li>
+            <li>Innovation means a million people are using what you build.</li>
             <li>文章千古事，得失寸心知。</li>
             <li>Find the courage to beyond boundaries.</li>
           </ul>
